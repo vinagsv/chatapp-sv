@@ -1,27 +1,39 @@
-# Logs
-logs
-*.log
+# Node modules
+node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+pnpm-error.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# Environment Variables
 .env
-test.json
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
+# Dependency Lock Files (keep one if required)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build Output
+dist/
+build/
+
+# Vite Specific
+.vite/
+.vitepress/
+.cache/
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# MacOS Files
+.DS_Store
