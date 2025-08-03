@@ -1,0 +1,125 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, cupcake, retro cupcake, bumblebee,
+    emerald, corporate, synthwave, retro, cyberpunk, valentine, halloween,
+    garden, forest, aqua, lofi, pastel, fantasy, wireframe, black, luxury,
+    dracula, cmyk, autumn, business, acid, lemonade, night, coffee, winter, dim,
+    nord, sunset;
+}
+
+/* =================================== */
+/* Add this to your global CSS file (index.css or App.css) */
+
+/* Mobile viewport fix */
+@media (max-width: 1023px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Prevent zoom on input focus */
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+/* Chat background patterns */
+.chat-background-1 {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f0f0f0' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.chat-background-2 {
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23e0e0e0' fill-opacity='0.05'%3E%3Cpolygon points='10,0 20,10 10,20 0,10'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.chat-background-3 {
+  background: linear-gradient(
+    45deg,
+    transparent 46%,
+    rgba(0, 0, 0, 0.02) 49%,
+    rgba(0, 0, 0, 0.02) 51%,
+    transparent 54%
+  );
+  background-size: 20px 20px;
+}
+
+/* Smooth transitions for mobile */
+@media (max-width: 1023px) {
+  .page-transition {
+    transition: transform 0.3s ease-in-out;
+  }
+
+  .slide-in-right {
+    transform: translateX(0);
+  }
+
+  .slide-out-left {
+    transform: translateX(-100%);
+  }
+
+  .slide-in-left {
+    transform: translateX(0);
+  }
+
+  .slide-out-right {
+    transform: translateX(100%);
+  }
+}
+
+/* Chat bubble improvements for mobile */
+@media (max-width: 1023px) {
+  .chat-bubble {
+    max-width: 85vw;
+    word-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .chat-bubble img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Mobile menu improvements */
+.mobile-menu-overlay {
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Status indicator pulse animation */
+.status-online {
+  animation: pulse-green 2s infinite;
+}
+
+@keyframes pulse-green {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+  }
+}
+
+/* Safe area for mobile devices with notches */
+@supports (padding: max(0px)) {
+  .safe-area-top {
+    padding-top: max(1rem, env(safe-area-inset-top));
+  }
+
+  .safe-area-bottom {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+
+  .safe-area-left {
+    padding-left: max(1rem, env(safe-area-inset-left));
+  }
+
+  .safe-area-right {
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+}
